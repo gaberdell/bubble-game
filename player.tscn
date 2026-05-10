@@ -1,0 +1,70 @@
+[gd_scene format=3 uid="uid://bdjrp35wyev8l"]
+
+[ext_resource type="Texture2D" uid="uid://cxcy14lc3r587" path="res://images/eye_bubble.png" id="1_4flbx"]
+[ext_resource type="Script" uid="uid://ds7y07an6dqt0" path="res://scripts/BubblePlayer.cs" id="1_onrkg"]
+[ext_resource type="PackedScene" uid="uid://k7v5w5sqroqd" path="res://gpu_particles_2d.tscn" id="2_i3pqv"]
+[ext_resource type="Shader" uid="uid://ch3mjdbj1clmw" path="res://shader/bubble_shader.gdshader" id="3_hqtel"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_hqtel"]
+shader = ExtResource("3_hqtel")
+shader_parameter/wave_frequency = 32.0
+shader_parameter/wave_amplitude = 0.01
+shader_parameter/wave_speed = 5.0
+shader_parameter/wave_offset = 0.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_onrkg"]
+
+[sub_resource type="Animation" id="Animation_onrkg"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_i3pqv"]
+resource_name = "hitWall"
+length = 1.1333333
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.16666667, 0.36666667, 0.56666666, 0.7666667, 0.96666664, 1.1333332),
+"transitions": PackedFloat32Array(0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(0.5, 2), Vector2(2, 0.5), Vector2(0.75, 1.333), Vector2(1.333, 0.75), Vector2(0.9, 1.111), Vector2(1, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_hqtel"]
+_data = {
+&"RESET": SubResource("Animation_onrkg"),
+&"hitWall": SubResource("Animation_i3pqv")
+}
+
+[node name="Player" type="CharacterBody2D" unique_id=2134062448]
+texture_filter = 1
+script = ExtResource("1_onrkg")
+emitterScene = ExtResource("2_i3pqv")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1603794160]
+material = SubResource("ShaderMaterial_hqtel")
+texture = ExtResource("1_4flbx")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=386163198]
+visible = false
+scale = Vector2(2.5, 2.5)
+shape = SubResource("CircleShape2D_onrkg")
+debug_color = Color(0, 0.6, 0.69803923, 0.41960785)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1176850916]
+libraries/ = SubResource("AnimationLibrary_hqtel")

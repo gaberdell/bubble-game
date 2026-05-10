@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://bhxko5avvvk4m"]
+
+[ext_resource type="Script" uid="uid://qc7c7mj7id2e" path="res://scripts/SpeedPad.cs" id="1_6k2c3"]
+[ext_resource type="Texture2D" uid="uid://d2knhmmqshont" path="res://images/speed_pad.png" id="2_6k2c3"]
+[ext_resource type="Shader" uid="uid://l1b8goqjtcgn" path="res://shader/speed_pad.gdshader" id="2_ulfrw"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_mnje2"]
+shader = ExtResource("2_ulfrw")
+shader_parameter/timeScale = 1.0
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mnje2"]
+
+[node name="SpeedPad" type="Area2D" unique_id=344997145]
+script = ExtResource("1_6k2c3")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1641893352]
+z_index = -1
+texture_filter = 1
+texture_repeat = 2
+material = SubResource("ShaderMaterial_mnje2")
+texture = ExtResource("2_6k2c3")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1508064977]
+scale = Vector2(3.5, 3.5)
+shape = SubResource("RectangleShape2D_mnje2")
+debug_color = Color(0, 0.6, 0.69803923, 0)

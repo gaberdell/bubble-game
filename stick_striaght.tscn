@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://b7owfr70528em"]
+
+[ext_resource type="SpriteFrames" uid="uid://lkc2c88q2mtv" path="res://images/curve_tiles_sprite.tres" id="1_7oplq"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_sdlk2"]
+size = Vector2(100, 100)
+
+[node name="StickStriaght" type="StaticBody2D" unique_id=1133224540 groups=["sticky_object"]]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=440515589 groups=["sticky_object"]]
+texture_filter = 1
+sprite_frames = ExtResource("1_7oplq")
+frame = 1
+speed_scale = 0.0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=626305602]
+shape = SubResource("RectangleShape2D_sdlk2")

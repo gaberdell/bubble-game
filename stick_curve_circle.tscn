@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://b8fwqijg6rkws"]
+
+[ext_resource type="SpriteFrames" uid="uid://lkc2c88q2mtv" path="res://images/curve_tiles_sprite.tres" id="1_xvxjq"]
+
+[node name="StickCurveCircle" type="StaticBody2D" unique_id=1342950792 groups=["sticky_object"]]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1487012263 groups=["sticky_object"]]
+texture_filter = 1
+sprite_frames = ExtResource("1_xvxjq")
+frame = 2
+speed_scale = 0.0
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=1164077711 groups=["sticky_object"]]
+position = Vector2(-50, 50)
+polygon = PackedVector2Array(0, 0, 100, 0, 92.4, -38.3, 70.7, -70.7, 38.3, -92.4, 0, -100)

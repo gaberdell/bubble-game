@@ -1,0 +1,39 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://lkc2c88q2mtv"]
+
+[ext_resource type="Texture2D" uid="uid://cc57qvtaiaopn" path="res://images/curve_tiles.png" id="1_uaqvx"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4yyln"]
+atlas = ExtResource("1_uaqvx")
+region = Rect2(100, 100, 100, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hmmiv"]
+atlas = ExtResource("1_uaqvx")
+region = Rect2(100, 0, 100, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gyf1v"]
+atlas = ExtResource("1_uaqvx")
+region = Rect2(0, 0, 100, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7rjq2"]
+atlas = ExtResource("1_uaqvx")
+region = Rect2(0, 100, 100, 100)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4yyln")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hmmiv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gyf1v")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7rjq2")
+}],
+"loop": true,
+"name": &"default",
+"speed": 0.0
+}]

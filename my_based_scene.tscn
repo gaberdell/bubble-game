@@ -1,0 +1,278 @@
+[gd_scene format=3 uid="uid://dcld2axsgbfjc"]
+
+[ext_resource type="Script" uid="uid://d17y7h6c1axvx" path="res://scripts/CameraFollower.cs" id="1_caq0m"]
+[ext_resource type="PackedScene" uid="uid://bdjrp35wyev8l" path="res://player.tscn" id="1_r1rhk"]
+[ext_resource type="PackedScene" uid="uid://b8fwqijg6rkws" path="res://stick_curve_circle.tscn" id="5_fv86x"]
+[ext_resource type="PackedScene" uid="uid://bhxko5avvvk4m" path="res://speed_pad.tscn" id="5_sdlk2"]
+[ext_resource type="PackedScene" uid="uid://b7owfr70528em" path="res://stick_striaght.tscn" id="6_qnym5"]
+[ext_resource type="PackedScene" uid="uid://cthi4pstt0di8" path="res://stick_outer_curve.tscn" id="7_55hus"]
+[ext_resource type="PackedScene" uid="uid://bh6y60xe4e1gv" path="res://stick_center.tscn" id="8_xj76h"]
+
+[node name="MyBasedScene" type="Node2D" unique_id=1678243982]
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1072096503 node_paths=PackedStringArray("followObject")]
+zoom = Vector2(2, 2)
+script = ExtResource("1_caq0m")
+followObject = NodePath("../Player")
+
+[node name="Player" parent="." unique_id=2134062448 instance=ExtResource("1_r1rhk")]
+position = Vector2(-100, -98)
+
+[node name="SpeedPad" parent="." unique_id=344997145 instance=ExtResource("5_sdlk2")]
+position = Vector2(-300, -100)
+rotation = -1.5707964
+speedValue = 1000.0
+
+[node name="SpeedPad2" parent="." unique_id=758472266 instance=ExtResource("5_sdlk2")]
+position = Vector2(-100, 100)
+rotation = -3.1415927
+speedValue = 1000.0
+
+[node name="SpeedPad3" parent="." unique_id=600674391 instance=ExtResource("5_sdlk2")]
+position = Vector2(-100, -100)
+rotation = -3.1415927
+speedValue = 0.0
+
+[node name="StickCurveCircle" parent="." unique_id=1342950792 instance=ExtResource("5_fv86x")]
+position = Vector2(200, 0)
+
+[node name="StickCurveCircle5" parent="." unique_id=748583617 instance=ExtResource("5_fv86x")]
+position = Vector2(400, 200)
+
+[node name="StickCurveCircle6" parent="." unique_id=866700769 instance=ExtResource("5_fv86x")]
+position = Vector2(400, 400)
+rotation = 1.5707964
+
+[node name="StickCurveCircle2" parent="." unique_id=1691774950 instance=ExtResource("5_fv86x")]
+rotation = -1.5707964
+
+[node name="StickCurveCircle3" parent="." unique_id=1858264416 instance=ExtResource("5_fv86x")]
+position = Vector2(0, 200)
+rotation = -3.1415927
+
+[node name="StickCurveCircle4" parent="." unique_id=725634578 instance=ExtResource("5_fv86x")]
+position = Vector2(200, 400)
+rotation = -3.1415927
+
+[node name="StickStriaght" parent="." unique_id=1133224540 instance=ExtResource("6_qnym5")]
+position = Vector2(100, 0)
+
+[node name="StickStriaght3" parent="." unique_id=347571138 instance=ExtResource("6_qnym5")]
+position = Vector2(400, 300)
+rotation = 1.5707964
+
+[node name="StickStriaght4" parent="." unique_id=368915844 instance=ExtResource("6_qnym5")]
+position = Vector2(300, 400)
+rotation = 3.1415927
+
+[node name="StickStriaght2" parent="." unique_id=793755596 instance=ExtResource("6_qnym5")]
+position = Vector2(0, 100)
+rotation = -1.5707964
+
+[node name="StickOuterCurve" parent="." unique_id=1885328328 instance=ExtResource("7_55hus")]
+position = Vector2(300, 100)
+
+[node name="StickCurveCircle7" parent="." unique_id=1050702414 instance=ExtResource("5_fv86x")]
+position = Vector2(-600, -100)
+
+[node name="StickCurveCircle19" parent="." unique_id=1604888483 instance=ExtResource("5_fv86x")]
+position = Vector2(-400, 100)
+
+[node name="StickCurveCircle9" parent="." unique_id=69755448 instance=ExtResource("5_fv86x")]
+position = Vector2(-1000, -500)
+
+[node name="StickCurveCircle8" parent="." unique_id=1618769226 instance=ExtResource("5_fv86x")]
+position = Vector2(-800, -300)
+
+[node name="StickCurveCircle10" parent="." unique_id=2111354046 instance=ExtResource("5_fv86x")]
+position = Vector2(-1100, -500)
+rotation = -1.5707964
+
+[node name="StickCurveCircle13" parent="." unique_id=307213491 instance=ExtResource("5_fv86x")]
+position = Vector2(-1700, 100)
+rotation = -1.5707964
+
+[node name="StickCurveCircle14" parent="." unique_id=1593298319 instance=ExtResource("5_fv86x")]
+position = Vector2(-1700, 200)
+rotation = -3.1415927
+
+[node name="StickOuterCurve3" parent="." unique_id=529276732 instance=ExtResource("7_55hus")]
+position = Vector2(-500, 0)
+
+[node name="StickOuterCurve4" parent="." unique_id=326363658 instance=ExtResource("7_55hus")]
+position = Vector2(-700, -200)
+
+[node name="StickOuterCurve5" parent="." unique_id=1695979776 instance=ExtResource("7_55hus")]
+position = Vector2(-900, -400)
+
+[node name="StickOuterCurve6" parent="." unique_id=2065645399 instance=ExtResource("7_55hus")]
+position = Vector2(-1200, -400)
+rotation = -1.5707964
+
+[node name="StickOuterCurve2" parent="." unique_id=535689046 instance=ExtResource("7_55hus")]
+position = Vector2(100, 300)
+rotation = 3.1415927
+
+[node name="StickCenter2" parent="." unique_id=187572200 instance=ExtResource("8_xj76h")]
+position = Vector2(200, 100)
+
+[node name="StickCenter9" parent="." unique_id=1435306887 instance=ExtResource("8_xj76h")]
+position = Vector2(-600, 0)
+
+[node name="StickCenter10" parent="." unique_id=872081688 instance=ExtResource("8_xj76h")]
+position = Vector2(-700, -100)
+
+[node name="StickCenter11" parent="." unique_id=180215906 instance=ExtResource("8_xj76h")]
+position = Vector2(-800, -200)
+
+[node name="StickCenter12" parent="." unique_id=2140880876 instance=ExtResource("8_xj76h")]
+position = Vector2(-900, -300)
+
+[node name="StickCenter13" parent="." unique_id=1436405796 instance=ExtResource("8_xj76h")]
+position = Vector2(-1000, -400)
+
+[node name="StickCenter14" parent="." unique_id=1687867131 instance=ExtResource("8_xj76h")]
+position = Vector2(-1100, -400)
+
+[node name="StickCenter16" parent="." unique_id=2089127448 instance=ExtResource("8_xj76h")]
+position = Vector2(-1200, -300)
+
+[node name="StickCurveCircle11" parent="." unique_id=886524656 instance=ExtResource("5_fv86x")]
+position = Vector2(-1300, -300)
+rotation = -1.5707964
+
+[node name="StickOuterCurve7" parent="." unique_id=1546265847 instance=ExtResource("7_55hus")]
+position = Vector2(-1400, -200)
+rotation = -1.5707964
+
+[node name="StickCenter15" parent="." unique_id=1609176228 instance=ExtResource("8_xj76h")]
+position = Vector2(-1300, -200)
+
+[node name="StickCenter17" parent="." unique_id=1364020876 instance=ExtResource("8_xj76h")]
+position = Vector2(-1400, -100)
+
+[node name="StickCurveCircle12" parent="." unique_id=1551536904 instance=ExtResource("5_fv86x")]
+position = Vector2(-1500, -100)
+rotation = -1.5707964
+
+[node name="StickOuterCurve8" parent="." unique_id=325023014 instance=ExtResource("7_55hus")]
+position = Vector2(-1600, 0)
+rotation = -1.5707964
+
+[node name="StickOuterCurve9" parent="." unique_id=1445326575 instance=ExtResource("7_55hus")]
+position = Vector2(-1600, 300)
+rotation = -3.1415927
+
+[node name="StickCenter18" parent="." unique_id=1212735148 instance=ExtResource("8_xj76h")]
+position = Vector2(-1500, 0)
+
+[node name="StickCenter19" parent="." unique_id=631943452 instance=ExtResource("8_xj76h")]
+position = Vector2(-1600, 100)
+
+[node name="StickCenter20" parent="." unique_id=1593840573 instance=ExtResource("8_xj76h")]
+position = Vector2(-1600, 200)
+
+[node name="StickCenter22" parent="." unique_id=384526198 instance=ExtResource("8_xj76h")]
+position = Vector2(-1500, 300)
+
+[node name="StickCurveCircle15" parent="." unique_id=164257303 instance=ExtResource("5_fv86x")]
+position = Vector2(-1500, 400)
+rotation = -3.1415927
+
+[node name="StickOuterCurve10" parent="." unique_id=1244589042 instance=ExtResource("7_55hus")]
+position = Vector2(-1400, 500)
+rotation = -3.1415927
+
+[node name="StickCenter21" parent="." unique_id=2014410271 instance=ExtResource("8_xj76h")]
+position = Vector2(-1400, 400)
+
+[node name="StickCenter23" parent="." unique_id=423918098 instance=ExtResource("8_xj76h")]
+position = Vector2(-1300, 500)
+
+[node name="StickCurveCircle16" parent="." unique_id=1241072713 instance=ExtResource("5_fv86x")]
+position = Vector2(-1300, 600)
+rotation = -3.1415927
+
+[node name="StickCurveCircle17" parent="." unique_id=870124093 instance=ExtResource("5_fv86x")]
+position = Vector2(-1100, 800)
+rotation = -3.1415927
+
+[node name="StickCurveCircle18" parent="." unique_id=2141692603 instance=ExtResource("5_fv86x")]
+position = Vector2(-1000, 800)
+rotation = -4.712389
+
+[node name="StickCurveCircle20" parent="." unique_id=965438621 instance=ExtResource("5_fv86x")]
+position = Vector2(-400, 200)
+rotation = -4.712389
+
+[node name="StickOuterCurve11" parent="." unique_id=506906656 instance=ExtResource("7_55hus")]
+position = Vector2(-1200, 700)
+rotation = -3.1415927
+
+[node name="StickOuterCurve12" parent="." unique_id=61014644 instance=ExtResource("7_55hus")]
+position = Vector2(-900, 700)
+rotation = -4.712389
+
+[node name="StickCurveCircle21" parent="." unique_id=1517206750 instance=ExtResource("5_fv86x")]
+position = Vector2(-800, 600)
+rotation = -4.712389
+
+[node name="StickOuterCurve13" parent="." unique_id=1533237219 instance=ExtResource("7_55hus")]
+position = Vector2(-700, 500)
+rotation = -4.712389
+
+[node name="StickCurveCircle22" parent="." unique_id=1826644437 instance=ExtResource("5_fv86x")]
+position = Vector2(-600, 400)
+rotation = -4.712389
+
+[node name="StickOuterCurve14" parent="." unique_id=1764912362 instance=ExtResource("7_55hus")]
+position = Vector2(-500, 300)
+rotation = -4.712389
+
+[node name="StickCenter24" parent="." unique_id=392197321 instance=ExtResource("8_xj76h")]
+position = Vector2(-1200, 600)
+
+[node name="StickCenter25" parent="." unique_id=666782174 instance=ExtResource("8_xj76h")]
+position = Vector2(-1100, 700)
+
+[node name="StickCenter26" parent="." unique_id=695573416 instance=ExtResource("8_xj76h")]
+position = Vector2(-1000, 700)
+
+[node name="StickCenter27" parent="." unique_id=1165099913 instance=ExtResource("8_xj76h")]
+position = Vector2(-900, 600)
+
+[node name="StickCenter28" parent="." unique_id=1152601004 instance=ExtResource("8_xj76h")]
+position = Vector2(-800, 500)
+
+[node name="StickCenter29" parent="." unique_id=313202880 instance=ExtResource("8_xj76h")]
+position = Vector2(-700, 400)
+
+[node name="StickCenter30" parent="." unique_id=864319902 instance=ExtResource("8_xj76h")]
+position = Vector2(-600, 300)
+
+[node name="StickCenter31" parent="." unique_id=594133614 instance=ExtResource("8_xj76h")]
+position = Vector2(-500, 200)
+
+[node name="StickCenter32" parent="." unique_id=1258679994 instance=ExtResource("8_xj76h")]
+position = Vector2(-500, 100)
+
+[node name="StickCenter3" parent="." unique_id=1888086543 instance=ExtResource("8_xj76h")]
+position = Vector2(100, 100)
+
+[node name="StickCenter4" parent="." unique_id=1638760871 instance=ExtResource("8_xj76h")]
+position = Vector2(100, 200)
+
+[node name="StickCenter5" parent="." unique_id=777352068 instance=ExtResource("8_xj76h")]
+position = Vector2(200, 200)
+
+[node name="StickCenter6" parent="." unique_id=172796522 instance=ExtResource("8_xj76h")]
+position = Vector2(200, 300)
+
+[node name="StickCenter7" parent="." unique_id=857371593 instance=ExtResource("8_xj76h")]
+position = Vector2(300, 300)
+
+[node name="StickCenter8" parent="." unique_id=1751802043 instance=ExtResource("8_xj76h")]
+position = Vector2(300, 200)
+
+[connection signal="HitWall" from="Player" to="Camera2D" method="AddCamShake"]
+[connection signal="SpeedEffects" from="Player" to="Camera2D" method="CamSize"]

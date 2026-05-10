@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://bh6y60xe4e1gv"]
+
+[ext_resource type="SpriteFrames" uid="uid://lkc2c88q2mtv" path="res://images/curve_tiles_sprite.tres" id="1_idc6a"]
+
+[node name="StickCenter2" type="AnimatedSprite2D" unique_id=187572200 groups=["sticky_object"]]
+texture_filter = 1
+sprite_frames = ExtResource("1_idc6a")
+speed_scale = 0.0

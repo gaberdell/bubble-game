@@ -1,0 +1,49 @@
+[gd_scene format=3 uid="uid://e1523wfc1t31"]
+
+[ext_resource type="Script" uid="uid://c7bwpxkn6tydk" path="res://MainMenuButton.cs" id="1_i26rj"]
+[ext_resource type="PackedScene" uid="uid://dcld2axsgbfjc" path="res://my_based_scene.tscn" id="2_eiy7p"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_kjwba"]
+font_size = 40
+shadow_size = 30
+shadow_color = Color(0, 0, 0, 1)
+shadow_offset = Vector2(5, 5)
+
+[node name="Control" type="Control" unique_id=1150000767]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="." unique_id=527471783]
+layout_mode = 0
+offset_left = 58.0
+offset_top = 28.0
+offset_right = 1061.0
+offset_bottom = 347.0
+text = "DOT COM BUBBLE CRASH of 2003 :
+SURVIVE SIMULATOR"
+label_settings = SubResource("LabelSettings_kjwba")
+
+[node name="Button" type="Button" parent="." unique_id=2118782870]
+layout_mode = 0
+offset_left = 372.0
+offset_top = 220.0
+offset_right = 770.0
+offset_bottom = 425.0
+script = ExtResource("1_i26rj")
+playScene = ExtResource("2_eiy7p")
+
+[node name="Label" type="Label" parent="Button" unique_id=729326535]
+layout_mode = 0
+offset_left = 106.0
+offset_top = 55.0
+offset_right = 303.0
+offset_bottom = 145.0
+text = "PLAY"
+label_settings = SubResource("LabelSettings_kjwba")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=716965481]
+offset = Vector2(500, 300)
